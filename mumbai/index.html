@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interior Designers in Mumbai — All Localities | NoBroker</title>
+<meta name="description" content="Find the best interior designers in Mumbai across 250+ localities. Compare verified professionals, check pricing, and get free quotes on NoBroker.">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .city-hero-grid { display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: start; }
+  .city-quick-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 24px; }
+  .city-quick-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 14px; }
+  .city-quick-row:last-child { border-bottom: none; }
+  .city-quick-row span:first-child { color: rgba(255,255,255,0.6); }
+  .city-quick-row span:last-child { color: #fff; font-weight: 600; }
+  .zone-filter { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+  .zone-btn { background: var(--nb-light); border: 1.5px solid var(--nb-border); border-radius: 100px; padding: 7px 16px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: var(--font-body); color: var(--nb-navy); transition: all 0.2s; }
+  .zone-btn.active, .zone-btn:hover { background: var(--nb-orange); border-color: var(--nb-orange); color: #fff; }
+  @media (max-width: 900px) { .city-hero-grid { grid-template-columns: 1fr; } .city-quick-card { display: none; } }
+</style>
+</head>
+<body>
+
+<div id="nav-mount"></div>
+
+<div class="breadcrumb">
+  <a href="../index.html">NoBroker</a>
+  <span>›</span>
+  <a href="#">Interior Designers</a>
+  <span>›</span>
+  <span>Mumbai</span>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="city-hero-grid">
+      <div>
+        <div class="hero-tag">📍 Mumbai, Maharashtra</div>
+        <h1>Interior Designers<br>in <span>Mumbai</span></h1>
+        <p>Discover 580+ verified interior designers across 250+ Mumbai localities. From Malad to Bandra, Powai to Juhu — find trusted professionals who know your neighbourhood.</p>
+        <div class="search-bar" style="max-width:500px">
+          <input type="text" placeholder="Search locality (e.g. Andheri, Bandra)…" />
+          <button>Search</button>
+        </div>
+        <div class="hero-stats" style="margin-top:28px">
+          <div class="hero-stat"><strong>580+</strong><span>Designers</span></div>
+          <div class="hero-stat"><strong>250</strong><span>Localities</span></div>
+          <div class="hero-stat"><strong>12,500</strong><span>Monthly Searches</span></div>
+          <div class="hero-stat"><strong>₹7–25L</strong><span>Typical Range</span></div>
+        </div>
+      </div>
+      <div class="city-quick-card">
+        <div style="font-family:var(--font-display);font-size:16px;font-weight:700;color:#fff;margin-bottom:16px">Mumbai Quick Facts</div>
+        <div class="city-quick-row"><span>City Type</span><span>Metro</span></div>
+        <div class="city-quick-row"><span>Localities</span><span>250+</span></div>
+        <div class="city-quick-row"><span>Avg Design Cost</span><span>₹11 Lakh</span></div>
+        <div class="city-quick-row"><span>Popular Style</span><span>Contemporary</span></div>
+        <div class="city-quick-row"><span>Avg Project Time</span><span>55 days</span></div>
+        <div class="city-quick-row"><span>Verified Designers</span><span>580+</span></div>
+        <div class="city-quick-row"><span>Phase</span><span>Phase 1 — Live ✅</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Localities Section -->
+<section>
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Localities in Mumbai</h2>
+        <p class="section-sub">Browse interior designers by locality — each page has local pricing, top designers, and neighbourhood insights</p>
+      </div>
+    </div>
+    <div class="zone-filter">
+      <button class="zone-btn active" onclick="filterZone('all', this)">All Zones</button>
+      <button class="zone-btn" onclick="filterZone('Western Suburbs', this)">Western Suburbs</button>
+      <button class="zone-btn" onclick="filterZone('Eastern Suburbs', this)">Eastern Suburbs</button>
+    </div>
+    <div class="city-localities" id="localities-grid"></div>
+  </div>
+</section>
+
+<!-- Services in Mumbai -->
+<section style="background:var(--nb-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Interior Design Services in Mumbai</h2>
+    <p class="section-sub">All 8 service categories available across Mumbai localities</p>
+    <div class="services-grid" id="services-grid"></div>
+  </div>
+</section>
+
+<!-- Top Designers -->
+<section>
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Top Interior Designers in Mumbai</h2>
+        <p class="section-sub">Verified professionals with proven track records</p>
+      </div>
+      <a href="#" class="view-all">View all 580+ →</a>
+    </div>
+    <div class="designers-grid" id="designers-grid"></div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section style="background:var(--nb-light)">
+  <div class="section-inner">
+    <h2 class="section-title">How to Hire an Interior Designer in Mumbai via NoBroker</h2>
+    <p class="section-sub" style="margin-bottom:36px">Simple, transparent, and free of brokerage</p>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="step-num">1</div>
+        <div class="step-title">Share Your Requirements</div>
+        <div class="step-desc">Tell us your locality, BHK size, style preference, and budget. Takes under 2 minutes.</div>
+      </div>
+      <div class="how-step">
+        <div class="step-num">2</div>
+        <div class="step-title">Get Matched Instantly</div>
+        <div class="step-desc">We match you with 3–5 verified designers in your Mumbai locality with relevant experience.</div>
+      </div>
+      <div class="how-step">
+        <div class="step-num">3</div>
+        <div class="step-title">Compare Portfolios & Quotes</div>
+        <div class="step-desc">Review portfolios, read reviews, and compare transparent itemised quotes side-by-side.</div>
+      </div>
+      <div class="how-step">
+        <div class="step-num">4</div>
+        <div class="step-title">Book & Track Progress</div>
+        <div class="step-desc">Book your designer on NoBroker and track project milestones from design to handover.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cost Table -->
+<section>
+  <div class="section-inner">
+    <h2 class="section-title">Interior Design Costs in Mumbai</h2>
+    <p class="section-sub" style="margin-bottom:28px">Average cost ranges across all service types (2025)</p>
+    <div class="table-wrap">
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th>Service Type</th>
+            <th>Typical Cost Range</th>
+            <th>Timeline</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody id="cost-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--nb-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Frequently Asked Questions — Mumbai</h2>
+    <p class="section-sub" style="margin-bottom:28px">Common questions about interior design in Mumbai</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">What is the average interior design cost in Mumbai? <span class="chevron">⌄</span></button>
+        <div class="faq-a">The average interior design cost in Mumbai ranges from ₹6 Lakh to ₹25 Lakh for a standard 2–3BHK, depending on the locality, materials, and scope. Localities like Bandra and Juhu tend to command 30–40% premium over suburbs like Malad or Kandivali.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Which are the best localities to hire interior designers in Mumbai? <span class="chevron">⌄</span></button>
+        <div class="faq-a">NoBroker has verified interior designers across all major Mumbai localities including Andheri, Bandra, Powai, Goregaon, Malad, Juhu, Borivali, Kandivali, Thane, and Navi Mumbai. Each locality has designers experienced with local building norms and suppliers.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does an interior design project take in Mumbai? <span class="chevron">⌄</span></button>
+        <div class="faq-a">Most interior design projects in Mumbai take 45–90 days for a full 2BHK. Modular kitchens take 15–25 days. Turnkey projects for larger homes can take 3–6 months. Timelines may vary due to building society permissions, which NoBroker designers are experienced in navigating.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Does NoBroker verify interior designers in Mumbai? <span class="chevron">⌄</span></button>
+        <div class="faq-a">Yes. All designers on NoBroker go through a 3-step verification: credential check, portfolio review, and client reference verification. Verified designers display a green ✅ badge and have a minimum 4.5★ rating from 10+ verified reviews.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What are the most popular interior design styles in Mumbai? <span class="chevron">⌄</span></button>
+        <div class="faq-a">Contemporary and Modern Minimalist are the top styles in Mumbai, particularly in compact 1–2BHK apartments. Bandra and Juhu favour Luxury and Art Deco styles. Powai and Goregaon lean towards Scandinavian and Japandi influences. NoBroker designers are experienced across all these styles.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="section-inner">
+    <div class="cta-banner">
+      <div>
+        <h2>Get 3 Free Quotes from Mumbai's Top Designers</h2>
+        <p>No brokerage. No spam. Just verified designers ready to transform your home.</p>
+      </div>
+      <a class="cta-btn-white" href="#">Get Free Quotes Now</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-mount"></div>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/components.js"></script>
+<script>
+document.getElementById('nav-mount').innerHTML = renderNavCity();
+document.getElementById('footer-mount').innerHTML = renderFooter();
+
+// Render localities
+const localityLinks = {
+  malad: 'malad/index.html',
+  goregaon: 'goregaon/index.html',
+  andheri: 'andheri/index.html',
+  bandra: 'bandra/index.html',
+  powai: 'powai/index.html',
+  juhu: 'juhu/index.html',
+};
+
+function renderLocalities(zone) {
+  const grid = document.getElementById('localities-grid');
+  grid.innerHTML = '';
+  Object.entries(NOBROKER_DATA.localities).forEach(([key, loc]) => {
+    if (zone !== 'all' && loc.zone !== zone) return;
+    const pct = loc.livabilityScore;
+    grid.innerHTML += `
+    <a href="${localityLinks[key]}" class="city-locality-card">
+      <div class="zone">${loc.zone}</div>
+      <h3>${loc.name}</h3>
+      <div style="font-size:13px;color:var(--nb-gray)">PIN: ${loc.pin} · Pop: ${loc.population}</div>
+      <div class="prop-val">Avg Property: ${loc.avgPropertyValue}</div>
+      <div class="score">
+        <span>Livability: ${pct}/100</span>
+        <div class="score-bar"><div class="score-fill" style="width:${pct}%"></div></div>
+        <span>${pct}%</span>
+      </div>
+      <div style="font-size:13px;color:var(--nb-orange);font-weight:600;margin-top:6px">Avg Interior Cost: ${loc.avgInteriorCost} →</div>
+    </a>`;
+  });
+}
+
+function filterZone(zone, el) {
+  document.querySelectorAll('.zone-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  renderLocalities(zone);
+}
+
+renderLocalities('all');
+
+// Services
+const servGrid = document.getElementById('services-grid');
+NOBROKER_DATA.services.forEach(s => {
+  servGrid.innerHTML += `
+  <a href="andheri/index.html" class="service-card">
+    <div class="service-icon">${s.icon}</div>
+    <div class="service-name">${s.name}</div>
+    <div class="service-meta">${s.avgCost}</div>
+    <div class="service-meta">${s.avgTime}</div>
+    <div class="service-arrow">→</div>
+  </a>`;
+});
+
+// Designers
+const dGrid = document.getElementById('designers-grid');
+NOBROKER_DATA.designers.forEach(d => {
+  dGrid.innerHTML += `
+  <div class="designer-card">
+    <div class="designer-header">
+      <div class="designer-avatar">${d.img}</div>
+      <div>
+        <div class="designer-name">${d.name}</div>
+        <div class="designer-spec">${d.speciality}</div>
+      </div>
+      ${d.verified ? '<div class="verified-badge">✅ Verified</div>' : ''}
+    </div>
+    <div class="designer-rating">${renderStars(d.rating)} ${d.rating} <span style="color:var(--nb-gray);font-weight:400">(${d.reviews} reviews)</span></div>
+    <div class="designer-price">${d.price} onwards</div>
+    <div class="designer-btns">
+      <button class="btn-primary">Get Quote</button>
+      <button class="btn-secondary">View Portfolio</button>
+    </div>
+  </div>`;
+});
+
+// Cost table
+const costBodies = {
+  'Home Interior Designers': ['₹8–25 Lakh', '45–90 days', 'Full Home Makeover'],
+  'Modular Kitchen Designers': ['₹1.5–6 Lakh', '15–30 days', 'Kitchen Upgrade'],
+  'Home Renovation Services': ['₹3–15 Lakh', '30–60 days', 'Structural Changes'],
+  'Turnkey Home Interior Services': ['₹12–40 Lakh', '60–120 days', 'Complete Handover'],
+  'Space-Saving Interior Solutions': ['₹2–8 Lakh', '20–40 days', 'Compact Homes'],
+  'Bathroom Interior Designers': ['₹80K–3 Lakh', '10–20 days', 'Bathroom Remodel'],
+  'Office Interior Designers': ['₹5–20 Lakh', '30–75 days', 'Work Spaces'],
+  'Luxury Interior Designers': ['₹25–80 Lakh', '90–180 days', 'Premium Homes'],
+};
+const tbody = document.getElementById('cost-table-body');
+Object.entries(costBodies).forEach(([name, [cost, time, bestFor]]) => {
+  tbody.innerHTML += `<tr><td>${name}</td><td class="price">${cost}</td><td class="time">${time}</td><td>${bestFor}</td></tr>`;
+});
+
+initFAQs();
+</script>
+</body>
+</html>

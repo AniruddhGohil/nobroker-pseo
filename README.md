@@ -29,13 +29,13 @@ assets/
 |-------|-------|
 | Homepage | 1 |
 | City page (Mumbai) | 1 |
-| Locality pages | 6 (Malad, Goregaon, Andheri, Bandra, Powai, Juhu) |
+| Locality pages | 6 |
 | Service sub-pages | 48 (6 localities × 8 services) |
 | **Total** | **56 pages** |
 
 ## 🔗 URL Structure
 
-Follows the pSEO URL template from the strategy doc:
+pSEO URL template:
 ```
 /mumbai/{locality}/{service-slug}/
 ```
@@ -44,13 +44,6 @@ Examples:
 - `/mumbai/andheri/home-interior-designers/`
 - `/mumbai/bandra/luxury-interior-designers/`
 - `/mumbai/powai/modular-kitchen-designers/`
-
-## 🚀 Deploy to GitHub Pages
-
-1. Push this folder to a GitHub repo
-2. Go to Settings → Pages
-3. Set source to `main` branch, root `/`
-4. Your site will be live at `https://{username}.github.io/{repo-name}/`
 
 ## 📈 8 Service Categories
 
@@ -85,11 +78,3 @@ Examples:
 - ✅ Service-level sub-pages for each locality
 - ✅ Breadcrumb navigation
 - ✅ Static HTML — no server required
-
-## 🔧 To Scale Further
-
-Run the Python generators to add more cities/localities:
-```bash
-python3 generate_localities.py   # Add new localities
-python3 generate_services.py     # Regenerate service pages
-```
